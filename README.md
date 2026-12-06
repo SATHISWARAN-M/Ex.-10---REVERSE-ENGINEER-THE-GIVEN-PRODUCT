@@ -33,6 +33,7 @@
 ## Input:
 
 ### Output:
+<img width="652" height="636" alt="WhatsApp Image 2026-12-05 at 6 37 04 PM" src="https://github.com/user-attachments/assets/4b59b777-abb8-4602-8fa3-270026963dc1" />
 
 
 ### Name:SATHISWARAN M
